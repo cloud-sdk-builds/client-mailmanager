@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-mailmanager`](https://www.npmjs.com/package/@aws-sdk/client-mailmanager/v/3.1189.0).
+[`@aws-sdk/client-mailmanager`](https://www.npmjs.com/package/@aws-sdk/client-mailmanager/v/3.1190.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-mailmanager - [https://cloud-sdk-builds.github.io/?sdk=client-mailmanager](https://cloud-sdk-builds.github.io/?sdk=client-mailmanager)
-- @aws-sdk/client-mailmanager v3.1189.0 - [https://cloud-sdk-builds.github.io/?sdk=client-mailmanager&version=3.1189.0](https://cloud-sdk-builds.github.io/?sdk=client-mailmanager&version=3.1189.0)
+- @aws-sdk/client-mailmanager v3.1190.0 - [https://cloud-sdk-builds.github.io/?sdk=client-mailmanager&version=3.1190.0](https://cloud-sdk-builds.github.io/?sdk=client-mailmanager&version=3.1190.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1189.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1190.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-sEJSPVoF+nHReCo8K4hBVBxtEgl63YfuPI1pmbjDjJVpilORkZOCuwjTm5gH+uQk
+sha384-PrjSxgmSToEINVb935oGSX/06ya4ZcuiOIgVw2O42pc5cHGAgEdW3wTY2TEuk6c8
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-mailmanager": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1189.0/index.min.mjs"
+            "@aws-sdk/client-mailmanager": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1190.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1189.0/index.min.mjs": "sha384-sEJSPVoF+nHReCo8K4hBVBxtEgl63YfuPI1pmbjDjJVpilORkZOCuwjTm5gH+uQk"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1190.0/index.min.mjs": "sha384-PrjSxgmSToEINVb935oGSX/06ya4ZcuiOIgVw2O42pc5cHGAgEdW3wTY2TEuk6c8"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-mailmanager": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1189.0/index.min.mjs"
+                        "@aws-sdk/client-mailmanager": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1190.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1189.0/index.min.mjs": "sha384-sEJSPVoF+nHReCo8K4hBVBxtEgl63YfuPI1pmbjDjJVpilORkZOCuwjTm5gH+uQk"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-mailmanager@3.1190.0/index.min.mjs": "sha384-PrjSxgmSToEINVb935oGSX/06ya4ZcuiOIgVw2O42pc5cHGAgEdW3wTY2TEuk6c8"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1189.0`)
+* Always pin to a specific version (`@3.1190.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-mailmanager/blob/refs/tags/3.1189.0/LICENSE
+https://github.com/cloud-sdk-builds/client-mailmanager/blob/refs/tags/3.1190.0/LICENSE
 ```
 
 ---
